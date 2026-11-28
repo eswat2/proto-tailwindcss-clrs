@@ -34,5 +34,5 @@ minimumReleaseAgeExclude:
   - '@rollup/rollup-win32-ia32-msvc@4.68.9'
   - '@rollup/rollup-win32-x64-gnu@4.68.9'
   - '@rollup/rollup-win32-x64-msvc@4.68.9'
-  - postcss@8.5.34
+  - autoprefixer@10.7.1
   - rollup@4.68.9
